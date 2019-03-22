@@ -13,7 +13,7 @@ Cashshuffle plugin contains the number of parts:
 8. `servers.json` -  list of servers for shuffling
 9. `messages_pb2` - automatically generated file from protobuf specification. It is used only indirectly via `messages.py`
 
-## [round.py](https://github.com/clifordsymack/Electron-Cash/blob/master/plugins/shuffle/round.py)
+## [round.py](https://github.com/Electron-Cash/Electron-Cash/blob/master/plugins/shuffle/round.py)
 
 This python file contains a single class called Round.  A round is a cycle of coin shuffle protocol (as opposed to the CashShuffle protocol).  Before utilizing this class, the wallet needs to select a coin to shuffle, and then find appropriate mixing partners (aka players) using the CashShuffle server (this happens in the client.py code).  Once the pool of players is set up, the coin shuffle protocol can begin.  
 
@@ -273,7 +273,7 @@ A function that checks for messages in the blame phase in the inbox.
 
 This function checks if all blame messages from players have the same reason and the accused player is in the players list.
 
-## [messages.py](https://github.com/clifordsymack/Electron-Cash/blob/master/plugins/shuffle/messages.py)
+## [messages.py](https://github.com/Electron-Cash/Electron-Cash/blob/master/plugins/shuffle/messages.py)
 
 This file contains one class, the Messages class.
 
@@ -389,7 +389,7 @@ They are as follows:
 * get_strs()
 * clear_packets()
 
-## [coin_utils.py](https://github.com/clifordsymack/Electron-Cash/blob/master/plugins/shuffle/coin_utils.py)
+## [coin_utils.py](https://github.com/Electron-Cash/Electron-Cash/blob/master/plugins/shuffle/coin_utils.py)
 
 This file contains the Coin class which is a class for interacting with the blockchain.
 
@@ -429,7 +429,7 @@ This function broadcasts a transaction to the bitcoin network.
 
 This function verifies a message (rather than a transaction) signature.
 
-## [crypto.py](https://github.com/clifordsymack/Electron-Cash/blob/master/plugins/shuffle/crypto.py) 
+## [crypto.py](https://github.com/Electron-Cash/Electron-Cash/blob/master/plugins/shuffle/crypto.py) 
 
 This file contain the one class Crypto which is used for cryptographic tasks in the plugin. This class contains the next methods:
 
@@ -462,7 +462,7 @@ This method decrypts message.
 
 This method implements for hashing the text.
 
-## [comms.py](https://github.com/clifordsymack/Electron-Cash/blob/master/plugins/shuffle/comms.py)
+## [comms.py](https://github.com/Electron-Cash/Electron-Cash/blob/master/plugins/shuffle/comms.py)
 
 This file contains 3 classes. Two of them is extensions of standard `Queue` class and one is extension of `Thread` class. 
 
@@ -509,7 +509,7 @@ This method close the socket.
 
 This method receives the message from socket, parse it, checks for consistency and returns message without protocol prefixes or None if there is no messages parsed. 
 
-## [client.py](https://github.com/clifordsymack/Electron-Cash/blob/master/plugins/shuffle/client.py) 
+## [client.py](https://github.com/Electron-Cash/Electron-Cash/blob/master/plugins/shuffle/client.py) 
 
 This file performs two primary functions, each encapsulated in their own class.  
 
@@ -602,7 +602,7 @@ Check if done.
 
 Returns public key from private key.
 
-## [qt.py](https://github.com/clifordsymack/Electron-Cash/blob/master/plugins/shuffle/qt.py)
+## [qt.py](https://github.com/Electron-Cash/Electron-Cash/blob/master/plugins/shuffle/qt.py)
 
 This file contains the Plugin class and helper functions. Plugin class is derived from BasePlugin class which in turn the part of ElectronCash and designed for implementation of internal plugins. 
 
