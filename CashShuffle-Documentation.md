@@ -1,6 +1,6 @@
 # Deprecated
 
-This document is deprecated.  For the latest CashShuffle documentation please [go to the CashShuffle specification here](https://github.com/cashshuffle/spec)
+This document is deprecated.  For the latest CashShuffle documentation please [go to the CashShuffle specification here].(https://github.com/cashshuffle/spec)
 
 ---
 
